@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I’m Josh Lynch
+# Hi, I’m Joshua Lynch
 
 ### Software Developer · Programmer Analyst
 Software Development student at **NBCC**
