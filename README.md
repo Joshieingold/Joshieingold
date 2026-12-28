@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I’m Josh Lynch 👋
+# Hi, I’m Josh Lynch
 
 ### Software Developer · Programmer Analyst
 Software Development student at **NBCC**
@@ -13,7 +13,7 @@ Software Development student at **NBCC**
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
 ### [Autobox](https://github.com/Joshieingold/Autobox-4) · `C#`
 Warehouse automation software that gathers data from Excel, tracks daily device processing against goals and reduces manual data entry. Used by Rogers Communications.
