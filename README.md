@@ -1,22 +1,45 @@
-# Hey, I’m Josh!
+<div align="center">
 
-I’m currently studying **Software Development** at **NBCC**.
+# Hi, I’m Josh Lynch 👋
 
-### Reach me:
-- Email: [joshlynch2001@gmail.com](mailto:joshlynch2001@gmail.com)
-- LinkedIn: [Josh Lynch](https://linkedin.com/in/joshlynch)
+### Software Developer · Programmer Analyst
+Software Development student at **NBCC**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://linkedin.com/in/joshlynch)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:joshlynch2001@gmail.com)
+[![Kattis](https://img.shields.io/badge/Kattis-F2AE00?style=for-the-badge)](https://open.kattis.com/users/josh-lynch)
+
+</div>
 
 ---
 
-## Languages & Tools:
-I work with a variety of languages and tools. Here's a snapshot:
+## 🚀 Featured Projects
 
-| Bash | C# | CSS | Git | HTML | Java | JS | MySQL | Node.js | Python | TS | Firebase |
-|------|----|-----|-----|------|------|----|-------|---------|--------|----|----------|
-| <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"><img src="https://bashlogo.com/img/symbol/png/monochrome_light.png" alt="bash" width="40" height="40"/></a> | <a href="https://learn.microsoft.com/en-us/dotnet/csharp/tour-of-csharp/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" alt="c#" width="40" height="40"/></a> | <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/></a> | <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/></a> | <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/></a> | <a href="https://www.java.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/></a> | <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/></a> | <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/></a> | <a href="https://nodejs.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/></a> | <a href="https://www.python.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/></a> | <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/></a> | <a href="https://firebase.google.com/support/faq" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/></a> |
+### [Autobox](https://github.com/Joshieingold/Autobox-4) · `C#`
+Warehouse automation software that gathers data from Excel, tracks daily device processing against goals and reduces manual data entry. Used by Rogers Communications.
 
-## Stats:
+### [Rojers: The Snake Method](https://github.com/Joshieingold/Rojers-The-Snake-Method) · `JavaScript`
+The classic Snake game with online features.
+
+### [WMS System](https://github.com/Joshieingold/WMS-System) · `C#`
+A warehouse management system project.
+
+### [Kattis Solutions](https://github.com/Joshieingold/Kattis) · `Python`
+My solutions to programming challenges on Kattis.
+
+## 🛠️ Languages & Tools
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=joshieingold&layout=compact&langs_count=6&theme=radical" height="200"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=joshieingold&theme=radical" height="200"/>
+  <img src="https://skillicons.dev/icons?i=cs,java,python,js,ts,bash,html,css,nodejs,mysql,firebase,git&perline=6" alt="C#, Java, Python, JavaScript, TypeScript, Bash, HTML, CSS, Node.js, MySQL, Firebase, Git"/>
+</p>
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="./profile/stats.svg" alt="GitHub stats" height="170"/>
+  <img src="./profile/top-langs.svg" alt="Top languages" height="170"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=joshieingold&theme=tokyonight&hide_border=true" alt="GitHub streak" height="170"/>
 </p>
